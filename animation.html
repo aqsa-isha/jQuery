@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+</head>
+<body>
+    <!-- Add interactivity and smooth transitions to your web page.
+
+    Animate element visibility and behavior. -->
+
+<!-- 
+    🚀 Common Effects
+Show / Hide: Display or hide elements.
+
+Fade: Smoothly change the element's opacity.
+
+Slide: Animate an element to slide up/down. -->
+
+
+
+
+<!-- show/hide -> display or hide elements -->
+ <button id="btnShow">Show</button>
+ <div id="box1" style="display: none; width:100px; height: 100px; background: blue;"></div>
+    
+
+<br><br>
+
+ <!-- .toggle() – Toggles between show and hide -->
+  <button id="btnToggle">Toggle</button>
+<div id="box3" style="width:100px; height:100px; background:green;"></div>
+
+
+<br><br>
+
+<!-- .fadeIn() – Gradually shows the element -->
+ <button id="btnFadeIn">Fade In</button>
+<div id="box4" style="display: none; width:100px; height:100px; background:purple;"></div>
+
+<br><br>
+
+<!-- .fadeOut() – Gradually hides the element -->
+ <button id="btnFadeOut">Fade Out</button>
+<div id="box5" style="width:100px; height:100px; background:orange;"></div>
+
+<br><br>
+
+
+<!-- .fadeToggle() – Toggles between fadeIn and fadeOut -->
+<button id="btnFadeToggle">Fade Toggle</button>
+<div id="box6" style="width:100px; height:100px; background:teal;"></div>
+
+
+<br><br>
+<!-- .slideUp() – Slides the element up (hide) -->
+<button id="btnSlideUp">Slide Up</button>
+<div id="box7" style="width:100px; height:100px; background:cyan;"></div>
+
+<br><br>
+
+<!-- .slideDown() – Slides the element down (show) -->
+ <button id="btnSlideDown">Slide Down</button>
+<div id="box8" style="display: none; width:100px; height:100px; background:magenta;"></div>
+ 
+<br><br>
+
+<!-- .slideToggle() – Toggles between slideUp and slideDown -->
+<button id="btnSlideToggle">Slide Toggle</button>
+<div id="box9" style="width:100px; height:100px; background:gray;"></div>
+
+
+
+<script>
+  $("#btnSlideDown").click(function() {
+    $("#box8").slideDown();
+  });
+</script>
+
+
+ <script>
+    // show/hide
+    $("#btnShow").click(function(){
+        $('#box1').show();
+    });
+
+
+    // Toggle
+    $("#btnToggle").click(function() {
+    $("#box3").toggle();
+  });
+
+
+  // fadeIn
+  $("#btnFadeIn").click(function() {
+    $("#box4").fadeIn();
+  });
+
+
+  //fadeOut
+  $("#btnFadeOut").click(function() {
+    $("#box5").fadeOut();
+  });
+  
+  // fadeToggle()
+  $("#btnFadeToggle").click(function() {
+    $("#box6").fadeToggle();
+  });
+
+  // Slideup
+  $("#btnSlideUp").click(function() {
+    $("#box7").slideUp();
+  });
+
+  // Slidedown
+  $("#btnSlideDown").click(function() {
+    $("#box8").slideDown();
+  });
+
+
+  //slidetoggle
+  $("#btnSlideToggle").click(function() {
+    $("#box9").slideToggle();
+  });
+
+
+
+
+
+ </script>
+</body>
+</html>

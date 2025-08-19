@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+     <!-- Event Methods:
+ .stopPropagation(), .preventDefault() -->
+
+ <!-- preventDefault():  This is called “preventing the default action” — the default
+   action is going to a new page. -->
+ <a href="https://www.google.com/" id="myLink">Go to Google</a>
+
+<!--  stopPropagation(): With stopPropagation() → only the button’s alert appears-->
+  <div id="outerDiv" style="padding: 20px; background-color: lightblue;">
+    This is a div 
+    <button id="myButton">Click Me</button>
+  </div>
+
+ <script>
+    // preventDefault()
+    $('#myLink').click(function(event) {
+        event.preventDefault(); //stop the link from to google
+        alert("You clicked the link, but we stopped it.");
+    }); 
+
+    // stopPropagation()
+    $('#outerDiv').click(function(){
+        alert("Div clicked");
+    });
+    $('#myButton').click(function(event) {
+        event.stopPropagation(); // stops the events from going to outer div
+        alert("Button clicked only");
+    });
+    
+ </script>
+    
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+    <!-- Event handling means doing something when something happens. -->
+     <!-- like: A button is clicked, A mouse moves over something. -->
+      <!-- A user types something, An input gets focus -->
+       <!-- Event handling means doing something when something happens -->
+
+       <!-- Binding events means connecting a function (code) to an event on an element,
+         so that when that event happens, the function runs automatically. -->
+    <!-- .click(), .hover(), .focus(), .blur() -->
+     <!-- .click(): Runs when you click on the element -->
+     <!-- <button id="btn">Click me</button>
+     <br>
+     <br> -->
+
+     <!-- .hover(): Runs on mouse in and out -->
+    <!-- <div id="box" style="width: 100px; height: 100px; background: red;"></div>
+    <br>
+    <br> -->
+
+    <!-- .focus(): Runs when input field is focused -->
+     <input type="text" id="name" placeholder="Enter your name">
+     
+     
+    <!-- blur(): Runs when input field loses focus -->
+     <!-- <input id="name1" type="text" placeholder="Enter your name"> -->
+     
+
+
+     <script>
+        // click
+        // $('#btn').click(function(){
+            //alert("You clicked the button!")
+        //}) 
+
+        // hover
+        // $('#box').hover(
+           //  function() {
+              //  $(this).css('background', 'green');
+           // },
+            // function() {
+                // $(this).css('background', 'red')
+           //  }
+       // );
+      
+
+
+        // focus
+        // $('#name').focus(function() {
+           // $(this).css('background', 'yellow');
+        // });
+
+        $('#name').focus(function(){
+        $(this).css('background', 'yellow');
+        });
+
+
+        // .blur()
+        // $('#name').blur(function() {
+          //  alert('You left the input field');
+        // });
+
+
+        $('#name').blur(function(){
+            alert("You left the input field");
+        });
+
+      
+       
+
+       
+     </script>
+    
+</body>
+</html>

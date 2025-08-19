@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery Text Change Example</title>
+  <!-- 1. Include jQuery library from CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <!-- 2. HTML element to change -->
+  <p id="para1">Hello</p>
+
+
+
+  <!-- Multiple elements with the same class -->
+  <p class="greeting">Hello</p>
+  <p class="greeting">Hello again</p>
+
+
+  <!-- ID -->
+    <!-- Multiple <p> elements -->
+  <p>First paragraph</p>
+  <p>Second paragraph</p>
+
+  <!-- 3. Your jQuery code -->
+  <script>
+    // Run this when DOM is fully loaded
+    $(document).ready(function(){
+      // Select element by ID and change its text
+      $('#para1').text("Hi There!");
+      });
+
+
+    $(document).ready(function(){
+      // Select all elements with class "greeting" and change their text
+      $('.greeting').text("Hi There!");
+    });
+
+    $(document).ready(function(){
+      // Select all <p> tags and change their text
+      $('p').text("Changed with jQuery!");
+    });
+  </script>
+
+</body>
+</html>

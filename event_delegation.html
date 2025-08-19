@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+    <!-- Event Delegation is a technique where you attach an event listener to a parent
+      element instead of individual child elements. -->
+     
+    <!-- Why use Event Delegation?
+    -> For better performance (fewer event handlers).
+
+    -> To handle dynamic elements created after page load.
+
+    -> Easier code management. -->
+
+  <!-- Example 1: Using .on() (Event Delegation): When we click a button inside a parent
+    <div>, it shows an alert. -->
+        <div id="box">
+            <button class="myBtn">Click Me</button>
+        </div>
+        <br>
+
+
+    <!-- Example 2: Using .off() (Remove Event): We first attach a click event, 
+     then we remove it using .off() -->
+
+     <button id="removeClick">Remove Click Event</button>
+
+
+    
+
+        <script>
+            // On button
+            $('#box').on('click', '.myBtn', function(){
+                alert("Button was Clicked")
+            })
+
+          
+, 
+            // Off Button
+            $('#removeClick').click(function(){
+                $('#box').off('click', '.myBtn');
+                alert('Click event removed');
+            });
+
+           $('#removeClick').click(function(){
+            $('#box').off('click', '.myBtn' );
+            alert("Click event removed");
+           });
+           
+
+        </script>
+   
+ 
+
+    
+</body>
+</html>

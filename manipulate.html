@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<style>
+    .highlight {
+        color: red;
+        background-color: aqua;
+    }
+    .red-box {
+        color: crimson;
+        text-align: center;
+    }
+    .unique {
+        color: indigo;
+    }
+    #my-box {
+        color: greenyellow;
+
+    }
+</style>
+<body>
+    <!-- Manipulating Classes:
+ .addClass(), .removeClass(), .toggleClass() -->
+
+ <!-- .addClass(): Adds a class to an element
+  <div id="myBox" class="unique">Hello</div>
+.removeClass(): Remove a class from an element. -->
+<!-- <div id="myBox1" class="highlight">Hi There!</div> -->
+<!-- .toggleClass(): If the class is there, it will remove it. If the class is not 
+ there, it will add it. -->
+<div id="my-box" class="red-box" >
+    Hello
+</div>
+
+  <script>
+
+    
+    // $(document).ready(function(){
+     //   $('#myBox').addClass('highlight');
+    // })
+    $('#my-box').toggleClass('red-box')
+    // $('#myBox').removeClass('unique')
+  </script>
+
+    
+</body>
+</html>
